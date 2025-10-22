@@ -2,7 +2,7 @@
 
 🎓 **CSE Student | FOSS Contributor | AI & Cloud Developer**  
 📍 Hyderabad, Telangana  
-📧 dharungrad@gmail.com | 📞 +91 91103 91265  
+📧 dharungrad@gmail.com 
 🔗 [code.swecha.org/dharungrad](https://code.swecha.org/dharungrad) • [LinkedIn](https://linkedin.com/in/dharun-kamisetty-b12ba3266) • [GitHub](https://github.com/dharun-kamisetty)
 
 ---
